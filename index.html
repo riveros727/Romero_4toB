@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Romero | Rosmarinus officinalis</title>
+<style>
+:root{
+  --verde-oscuro:#173f2a;
+  --verde:#2f6b45;
+  --verde-claro:#8fbc8f;
+  --crema:#f5f1df;
+  --blanco:#fffdf5;
+  --dorado:#c6a15b;
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#24352b;background:var(--crema);line-height:1.7}
+header{
+  min-height:72vh;display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:50px 20px;color:white;
+  background:linear-gradient(135deg,rgba(15,55,34,.94),rgba(53,105,67,.84)),
+  url('https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+.hero{max-width:900px}
+.badge{display:inline-block;padding:8px 18px;border:1px solid rgba(255,255,255,.5);border-radius:999px;letter-spacing:2px;font-size:.85rem}
+h1{font-size:clamp(3rem,8vw,6.5rem);margin:15px 0 5px;line-height:1}
+.hero p{font-size:1.2rem;max-width:700px;margin:20px auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(23,63,42,.97);display:flex;justify-content:center;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;padding:13px 16px;font-weight:bold;font-size:.9rem}
+nav a:hover{background:#3f8056}
+main{max-width:1100px;margin:auto;padding:45px 20px}
+section{margin-bottom:60px}
+h2{color:var(--verde-oscuro);font-size:2.1rem;margin-bottom:10px}
+h2::after{content:"";display:block;width:65px;height:4px;background:var(--dorado);margin-top:8px;border-radius:4px}
+.lead{font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:var(--blanco);border-radius:18px;padding:25px;box-shadow:0 8px 25px rgba(30,70,45,.10)}
+.card h3{color:var(--verde);margin-top:0}
+.photo{width:100%;height:270px;object-fit:cover;border-radius:18px;box-shadow:0 8px 22px rgba(0,0,0,.12)}
+.quote{background:#dcebdc;border-left:6px solid var(--verde);padding:22px;border-radius:12px;font-style:italic}
+ul{padding-left:22px}
+table{width:100%;border-collapse:collapse;background:white;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+th,td{padding:14px;text-align:left;border-bottom:1px solid #e4eadf}
+th{background:var(--verde);color:white}
+.note{font-size:.92rem;color:#526158}
+footer{background:var(--verde-oscuro);color:#eaf4ea;text-align:center;padding:35px 20px}
+.top{position:fixed;right:18px;bottom:18px;background:var(--verde);color:white;text-decoration:none;border-radius:50%;width:45px;height:45px;display:grid;place-items:center;font-size:22px}
+@media(max-width:600px){nav a{padding:10px 8px;font-size:.78rem}main{padding:30px 15px}.photo{height:220px}}
+</style>
+</head>
+<body id="inicio">
+
+<header>
+  <div class="hero">
+    <span class="badge">PLANTA AROMÁTICA Y MEDICINAL</span>
+    <h1>ROMERO</h1>
+    <p><strong>Rosmarinus officinalis</strong> — una planta mediterránea conocida por su aroma intenso, sus hojas características y su larga historia de uso culinario y tradicional.</p>
+    <a href="#conoce" style="display:inline-block;margin-top:12px;background:#fff;color:#173f2a;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold">Descubrir el romero ↓</a>
+  </div>
+</header>
+
+<nav>
+  <a href="#conoce">¿Qué es?</a>
+  <a href="#caracteristicas">Características</a>
+  <a href="#origen">Origen</a>
+  <a href="#composicion">Composición</a>
+  <a href="#usos">Usos</a>
+  <a href="#cuidados">Cuidados</a>
+  <a href="#precauciones">Precauciones</a>
+</nav>
+
+<main>
+<section id="conoce">
+  <h2>¿Qué es el romero?</h2>
+  <p class="lead">El romero es una planta aromática de la familia <em>Lamiaceae</em>. Su nombre científico actualmente aceptado es <em>Salvia rosmarinus</em>, aunque durante mucho tiempo fue conocido como <em>Rosmarinus officinalis</em>. Es un arbusto perenne que conserva sus hojas durante todo el año y que se caracteriza por su intenso aroma.</p>
+  <div class="grid">
+    <div class="card"><h3>🌿 Nombre científico</h3><p><em>Salvia rosmarinus</em> (antes <em>Rosmarinus officinalis</em>).</p></div>
+    <div class="card"><h3>🌱 Familia</h3><p>Lamiaceae, la misma familia botánica de plantas como la menta, la albahaca y la salvia.</p></div>
+    <div class="card"><h3>☀️ Tipo de planta</h3><p>Arbusto perenne, aromático y adaptado especialmente a climas mediterráneos.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="grid">
+    <img class="photo" src="https://images.unsplash.com/photo-1598901865262-4e9f0e2d3b5f?auto=format&fit=crop&w=1000&q=85" alt="Planta de romero">
+    <img class="photo" src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=1000&q=85" alt="Hierbas aromáticas">
+  </div>
+</section>
+
+<section id="caracteristicas">
+  <h2>Características principales</h2>
+  <div class="grid">
+    <div class="card"><h3>🍃 Hojas</h3><p>Son estrechas, alargadas y firmes. Su superficie superior suele ser verde y la parte inferior puede presentar un tono más claro y aspecto ligeramente blanquecino.</p></div>
+    <div class="card"><h3>💜 Flores</h3><p>Produce pequeñas flores que suelen presentar tonalidades azuladas, violetas o blanquecinas. Son visitadas por distintos insectos polinizadores.</p></div>
+    <div class="card"><h3>🌳 Tallo</h3><p>Con el paso del tiempo, sus tallos se vuelven leñosos. La planta puede crecer formando una mata compacta y ramificada.</p></div>
+    <div class="card"><h3>👃 Aroma</h3><p>Su olor característico procede principalmente de compuestos aromáticos presentes en sus tejidos y aceites esenciales.</p></div>
+  </div>
+</section>
+
+<section id="origen">
+  <h2>Origen y distribución</h2>
+  <p>El romero es originario de la región mediterránea, especialmente de zonas del sur de Europa y el norte de África. Está bien adaptado a ambientes con abundante luz solar, temperaturas cálidas y periodos de poca disponibilidad de agua.</p>
+  <div class="quote">El romero es una especie especialmente resistente: sus características le permiten desarrollarse en terrenos relativamente secos y soleados.</div>
+</section>
+
+<section id="composicion">
+  <h2>¿Qué contiene?</h2>
+  <p>El romero contiene diferentes sustancias naturales. Entre las más estudiadas se encuentran compuestos fenólicos y sustancias presentes en su aceite esencial.</p>
+  <table>
+    <tr><th>Componente o grupo</th><th>Descripción general</th></tr>
+    <tr><td>Ácido rosmarínico</td><td>Compuesto fenólico estudiado por sus propiedades antioxidantes.</td></tr>
+    <tr><td>Ácido carnósico</td><td>Compuesto fenólico característico del romero.</td></tr>
+    <tr><td>Carnosol</td><td>Compuesto relacionado con la actividad antioxidante de la planta.</td></tr>
+    <tr><td>Aceite esencial</td><td>Contiene sustancias aromáticas como 1,8-cineol, alcanfor y α-pineno, en proporciones que pueden variar.</td></tr>
+  </table>
+  <p class="note">La composición puede cambiar según la variedad, el lugar de cultivo, el clima y la forma de extracción.</p>
+</section>
+
+<section id="usos">
+  <h2>Usos del romero</h2>
+  <div class="grid">
+    <div class="card"><h3>🍽️ Cocina</h3><p>Se utiliza como hierba aromática para condimentar alimentos, especialmente verduras, papas, panes y diferentes preparaciones.</p></div>
+    <div class="card"><h3>🫖 Uso tradicional</h3><p>En distintas culturas se ha empleado en preparaciones tradicionales a base de la planta. Estos usos no sustituyen tratamientos médicos.</p></div>
+    <div class="card"><h3>🧴 Cosmética</h3><p>Sus extractos y componentes aromáticos aparecen en algunos productos cosméticos y de cuidado personal.</p></div>
+    <div class="card"><h3>🌸 Jardinería</h3><p>Es apreciado como planta ornamental y aromática, además de atraer insectos polinizadores cuando florece.</p></div>
+  </div>
+</section>
+
+<section id="cuidados">
+  <h2>¿Cómo cuidar una planta de romero?</h2>
+  <div class="grid">
+    <div class="card"><h3>☀️ Mucha luz</h3><p>Prefiere lugares luminosos y con varias horas de sol. Una buena iluminación favorece su crecimiento.</p></div>
+    <div class="card"><h3>💧 Riego moderado</h3><p>Necesita agua, pero no tolera bien el exceso de humedad constante. Es importante dejar que el sustrato drene correctamente.</p></div>
+    <div class="card"><h3>🪴 Buen drenaje</h3><p>Utiliza una maceta con agujeros y un sustrato que permita evacuar el agua con facilidad.</p></div>
+    <div class="card"><h3>✂️ Poda</h3><p>Una poda ligera puede ayudar a mantener la planta compacta. Evita retirar grandes cantidades de ramas de una sola vez.</p></div>
+  </div>
+</section>
+
+<section id="precauciones">
+  <h2>Precauciones</h2>
+  <p>Que una planta sea natural no significa que todas sus preparaciones sean adecuadas para todas las personas. El romero utilizado como condimento en cantidades habituales es diferente de extractos concentrados o aceites esenciales.</p>
+  <div class="quote"><strong>Importante:</strong> los aceites esenciales son sustancias concentradas y no deben ingerirse ni aplicarse de cualquier manera. Para usos medicinales o concentrados, es recomendable consultar a un profesional de salud.</div>
+</section>
+
+<section>
+  <h2>Dato curioso 🌿</h2>
+  <p>El nombre del romero ha estado relacionado históricamente con el paisaje mediterráneo y con sus hábitats cercanos al mar. Además, su fuerte aroma ha hecho que la planta tenga un lugar importante tanto en la cocina como en tradiciones populares.</p>
+</section>
+</main>
+
+<footer>
+  <h2 style="color:white">🌿 El Romero</h2>
+  <p>Página educativa sobre una de las plantas aromáticas más características del Mediterráneo.</p>
+  <p style="font-size:.85rem">Información presentada con fines educativos. Las imágenes se cargan desde Unsplash.</p>
+</footer>
+
+<a class="top" href="#inicio" title="Volver arriba">↑</a>
+</body>
+</html>
